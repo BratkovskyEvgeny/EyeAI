@@ -1,0 +1,8 @@
+{
+  "name": "EyeAI",
+  "description": "EyeAI is a specialized web application designed to act as a digital visual assistant for people with blindness or low vision. Unlike generic camera apps, EyeAI prioritizes safety, clarity, and speed.\nBuilt with a \"User-First\" accessibility interface, it features a high-contrast mode (yellow-on-black), massive touch targets, and haptic feedback. Users can instantly analyze their surroundings for obstacles, read documents via OCR, identify shopping items, or get fashion advice on clothing coordination.\nThe core intelligence is powered by Gemini 2.5 Flash, which analyzes complex visual scenes in seconds and converts them into concise, practical narratives. These narratives are immediately spoken aloud using Gemini's high-fidelity Text-to-Speech, providing a human-like, empathetic voice interface that feels natural, not robotic. EyeAI bridges the gap between the physical world and the user, fostering independence and confidence.\n",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
